@@ -1,0 +1,56 @@
+[
+  {
+    "id": 101,
+    "status": "completed",
+    "items": [
+      {
+        "name": "Ноутбук",
+        "price": 45000,
+        "qty": 1
+      }
+    ],
+    "promo": "PROMO2026"
+  },
+  {
+    "id": 102,
+    "status": "canceled",
+    "items": [
+      {
+        "name": "Монитор",
+        "price": 18000,
+        "qty": 2
+      }
+    ],
+    "promo": null
+  },
+  {
+    "id": 103,
+    "status": "completed",
+    "items": [],
+    "promo": null
+  },
+  {
+    "id": 104,
+    "status": "completed",
+    "items": [
+      {
+        "name": "Клавиатура",
+        "price": 3000,
+        "qty": 2
+      }
+    ],
+    "promo": null
+  },
+  {
+    "id": 105,
+    "status": "completed",
+    "items": [
+      {
+        "name": "Кабель HDMI",
+        "price": -500,
+        "qty": 1
+      }
+    ],
+    "promo": null
+  }
+]
